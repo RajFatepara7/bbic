@@ -1,0 +1,79 @@
+
+G40G17G80G49
+G0G90Z400.
+G55G90
+( Toolpath Name: D1_12_CD)
+( Output:)
+( Units: MM)
+( Tool Coordinates: Tip)
+( Tool Number: 1)
+( Tool Id: 18_U_DRILL)
+( Coolant: Standard)
+( Gauge Length: 90.000)
+( No canned drilling cycles)
+( Block:)
+( MIN X: -251.068)
+( MIN Y: -140.000)
+( MIN Z: -633.000)
+( MAX X: 281.832)
+( MAX Y: 114.500)
+( MAX Z: 2.000)
+( COORDINATE SYSTEM: Active Workplane)
+( Datum - Tool Tip:)
+(   X: 15.382)
+(   Y: -12.750)
+(   Z: 400.000)
+( Number of Flutes: 1)
+( Tool:   Drill)
+( DIAMETER: 18.000)
+( TAPER ANGLE: 60.000)
+( Safety:)
+( Tool Cutting Moves: Safe No Gouges)
+( Tool Leads: Safe No Gouges)
+( Tool Links: Safe No Gouges)
+( Holder Cutting Moves: Collisions Not Checked)
+( Holder Leads: Collisions Not Checked)
+( Holder Links: Collisions Not Checked)
+( Toolpath: Drilling)
+( STEPOVER: 5.000)
+( TOLERANCE:0.100)
+( RADIAL THICKNESS: 0.000)
+( AXIAL THICKNESS: 0.000)
+( Toolpath Stats:)
+( LENGTH: 3839.430)
+( TIME: 0/01/48)
+( LIFTS: 8)
+X-83.149Y34.442S1200M3
+Z2.M8
+G1Z-2.F60
+G0Z400.
+Y-34.442
+Z2.
+G1Z-2.
+G0Z400.
+X-34.442Y-83.149
+Z2.
+G1Z-2.
+G0Z400.
+X34.442
+Z2.
+G1Z-2.
+G0Z400.
+X83.149Y-34.442
+Z2.
+G1Z-2.
+G0Z400.
+Y34.442
+Z2.
+G1Z-2.
+G0Z400.
+X34.442Y83.149
+Z2.
+G1Z-2.
+G0Z400.
+X-34.442
+Z2.
+G1Z-2.
+G0Z400.
+M9
+M30

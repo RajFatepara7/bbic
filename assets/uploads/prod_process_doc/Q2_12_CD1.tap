@@ -1,0 +1,53 @@
+
+G40G17G80G49
+G0G90Z400.
+G55G90
+( Toolpath Name: Q2_12_CD)
+( Output:)
+( Units: MM)
+( Tool Coordinates: Tip)
+( Tool Number: 1)
+( Tool Id: 11_7_DRILL)
+( Coolant: Standard)
+( Gauge Length: 57.000)
+( No canned drilling cycles)
+( Block:)
+( MIN X: -5.722)
+( MIN Y: -5.723)
+( MIN Z: -60.000)
+( MAX X: 5.723)
+( MAX Y: 5.722)
+( MAX Z: -1.919)
+( COORDINATE SYSTEM: Active Workplane)
+( Datum - Tool Tip:)
+(   X: 0.000)
+(   Y: -0.000)
+(   Z: 400.000)
+( Number of Flutes: 1)
+( Tool:   Drill)
+( DIAMETER: 11.400)
+( TAPER ANGLE: 60.000)
+( Safety:)
+( Tool Cutting Moves: Safe No Gouges)
+( Tool Leads: Safe No Gouges)
+( Tool Links: Safe No Gouges)
+( Holder Cutting Moves: Collisions Not Checked)
+( Holder Leads: Collisions Not Checked)
+( Holder Links: Collisions Not Checked)
+( Toolpath: Drilling)
+( STEPOVER: 5.000)
+( TOLERANCE:0.100)
+( RADIAL THICKNESS: 0.000)
+( AXIAL THICKNESS: 0.000)
+( Toolpath Stats:)
+( LENGTH: 416.919)
+( TIME: 0/00/18)
+( LIFTS: 2)
+X0Y0Z1.081S800M3
+G1Z-2.919M8F30
+G0Z1.081
+Z-2.719
+G1Z-3.919
+G0Z400.
+M9
+M30

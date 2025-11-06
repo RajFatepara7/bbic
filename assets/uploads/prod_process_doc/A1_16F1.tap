@@ -1,0 +1,64 @@
+%
+:0001
+N10G40G17G80G49
+N20G0G90Z200.
+N30G55G90
+N40( Toolpath Name: A1_16F)
+N50( Output:)
+N60( Units: MM)
+N70( Tool Coordinates: Tip)
+N80( Tool Number: 1)
+N90( Tool Id: 2_1)
+N100( Coolant: Standard)
+N110( Gauge Length: 52.820)
+N120( No canned drilling cycles)
+N130( Block:)
+N140( MIN X: -44.827)
+N150( MIN Y: -31.970)
+N160( MIN Z: 6.200)
+N170( MAX X: 44.826)
+N180( MAX Y: -14.173)
+N190( MAX Z: 10.000)
+N200( COORDINATE SYSTEM: Active Workplane)
+N210( Datum - Tool Tip:)
+N220(   X: -0.000)
+N230(   Y: -23.072)
+N240(   Z: 200.000)
+N250( Number of Flutes: 1)
+N260( Tool:   End Mill)
+N270( DIAMETER: 16.000)
+N280( Safety:)
+N290( Tool Cutting Moves: Safe No Gouges)
+N300( Tool Leads: Safe No Gouges)
+N310( Tool Links: Safe No Gouges)
+N320( Holder Cutting Moves: Safe No Collisions)
+N330( Holder Leads: Safe No Collisions)
+N340( Holder Links: Safe No Collisions)
+N350( Toolpath: Raster Flat)
+N360( STEPOVER: 8.000)
+N370( TOLERANCE:0.010)
+N380( THICKNESS:0.000)
+N390( Toolpath Stats:)
+N400( LENGTH: 943.443)
+N410( TIME: 0/00/26)
+N420( LIFTS: 2)
+N430X-58.626Y-26.037S2200M3
+N440Z8.2M8
+N450G1Z6.2F600
+N460X-53.626
+N470X44.283
+N480X49.283
+N490G0Z93.65
+N500G1X-57.091Y-15.839F9999
+N510G0Z8.2
+N520G1Z6.2F600
+N530X-52.47Y-17.747
+N540X-44.336Y-21.106
+N550X44.335
+N560X49.335
+N570G0Z200.
+N580M9
+N590G91G28Z0
+N600G49H0
+N610G28X0Y0
+N620M30

@@ -1,0 +1,213 @@
+
+G40G17G80G49
+G0G90Z400.
+G55G90
+( Toolpath Name: P2_11_7_DRILL_CARBIDE)
+( Output:)
+( Units: MM)
+( Tool Coordinates: Tip)
+( Tool Number: 1)
+( Tool Id: 11_7_DRILL)
+( Coolant: Standard)
+( Gauge Length: 57.500)
+( No canned drilling cycles)
+( Block:)
+( MIN X: -11.000)
+( MIN Y: -147.498)
+( MIN Z: -295.000)
+( MAX X: 11.000)
+( MAX Y: 147.499)
+( MAX Z: 0.000)
+( COORDINATE SYSTEM: Active Workplane)
+( Datum - Tool Tip:)
+(   X: -0.000)
+(   Y: 0.001)
+(   Z: 400.000)
+( Number of Flutes: 1)
+( Tool:   Drill)
+( DIAMETER: 11.500)
+( TAPER ANGLE: 60.000)
+( Safety:)
+( Tool Cutting Moves: Safe No Gouges)
+( Tool Leads: Safe No Gouges)
+( Tool Links: Safe No Gouges)
+( Holder Cutting Moves: Collisions Not Checked)
+( Holder Leads: Collisions Not Checked)
+( Holder Links: Collisions Not Checked)
+( Toolpath: Drilling)
+( STEPOVER: 5.000)
+( TOLERANCE:0.100)
+( RADIAL THICKNESS: 0.000)
+( AXIAL THICKNESS: 0.000)
+( Toolpath Stats:)
+( LENGTH: 3807.001)
+( TIME: 0/02/37)
+( LIFTS: 55)
+X0Y0S1200M3
+Z3.M8
+G1Z-1.F50
+G0Z3.
+Z-.8
+G1Z-2.
+G0Z3.
+Z-1.8
+G1Z-3.
+G0Z3.
+Z-2.8
+G1Z-4.
+G0Z3.
+Z-3.8
+G1Z-5.
+G0Z3.
+Z-4.8
+G1Z-6.
+G0Z3.
+Z-5.8
+G1Z-7.
+G0Z3.
+Z-6.8
+G1Z-8.
+G0Z3.
+Z-7.8
+G1Z-9.
+G0Z3.
+Z-8.8
+G1Z-10.
+G0Z3.
+Z-9.8
+G1Z-11.
+G0Z3.
+Z-10.8
+G1Z-12.
+G0Z3.
+Z-11.8
+G1Z-13.
+G0Z3.
+Z-12.8
+G1Z-14.
+G0Z3.
+Z-13.8
+G1Z-15.
+G0Z3.
+Z-14.8
+G1Z-16.
+G0Z3.
+Z-15.8
+G1Z-17.
+G0Z3.
+Z-16.8
+G1Z-18.
+G0Z3.
+Z-17.8
+G1Z-19.
+G0Z3.
+Z-18.8
+G1Z-20.
+G0Z3.
+Z-19.8
+G1Z-21.
+G0Z3.
+Z-20.8
+G1Z-22.
+G0Z3.
+Z-21.8
+G1Z-23.
+G0Z3.
+Z-22.8
+G1Z-24.
+G0Z3.
+Z-23.8
+G1Z-25.
+G0Z3.
+Z-24.8
+G1Z-26.
+G0Z3.
+Z-25.8
+G1Z-27.
+G0Z3.
+Z-26.8
+G1Z-28.
+G0Z3.
+Z-27.8
+G1Z-29.
+G0Z3.
+Z-28.8
+G1Z-30.
+G0Z3.
+Z-29.8
+G1Z-31.
+G0Z3.
+Z-30.8
+G1Z-32.
+G0Z3.
+Z-31.8
+G1Z-33.
+G0Z3.
+Z-32.8
+G1Z-34.
+G0Z3.
+Z-33.8
+G1Z-35.
+G0Z3.
+Z-34.8
+G1Z-36.
+G0Z3.
+Z-35.8
+G1Z-37.
+G0Z3.
+Z-36.8
+G1Z-38.
+G0Z3.
+Z-37.8
+G1Z-39.
+G0Z3.
+Z-38.8
+G1Z-40.
+G0Z3.
+Z-39.8
+G1Z-41.
+G0Z3.
+Z-40.8
+G1Z-42.
+G0Z3.
+Z-41.8
+G1Z-43.
+G0Z3.
+Z-42.8
+G1Z-44.
+G0Z3.
+Z-43.8
+G1Z-45.
+G0Z3.
+Z-44.8
+G1Z-46.
+G0Z3.
+Z-45.8
+G1Z-47.
+G0Z3.
+Z-46.8
+G1Z-48.
+G0Z3.
+Z-47.8
+G1Z-49.
+G0Z3.
+Z-48.8
+G1Z-50.
+G0Z3.
+Z-49.8
+G1Z-51.
+G0Z3.
+Z-50.8
+G1Z-52.
+G0Z3.
+Z-51.8
+G1Z-53.
+G0Z3.
+Z-52.8
+G1Z-54.
+G0Z3.
+Z-53.8
+G1Z-55.
+G0Z400.
+M9
+M30

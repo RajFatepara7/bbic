@@ -1,0 +1,54 @@
+%
+:0001
+N10G40G17G80G49
+N20G0G90Z100.
+N30G55G90
+N40( Toolpath Name: A3_CHEMFAR)
+N50( Output:)
+N60( Units: MM)
+N70( Tool Coordinates: Tip)
+N80( Tool Number: 1)
+N90( Tool Id: 6_1)
+N100( Coolant: Standard)
+N110( Gauge Length: 16.700)
+N120( No canned drilling cycles)
+N130( Block:)
+N140( MIN X: -7.600)
+N150( MIN Y: -7.600)
+N160( MIN Z: -18.000)
+N170( MAX X: 7.600)
+N180( MAX Y: 7.600)
+N190( MAX Z: 0.000)
+N200( COORDINATE SYSTEM: Active Workplane)
+N210( Datum - Tool Tip:)
+N220(   X: 0.000)
+N230(   Y: 0.000)
+N240(   Z: 100.000)
+N250( Number of Flutes: 1)
+N260( Tool:   Drill)
+N270( DIAMETER: 15.200)
+N280( TAPER ANGLE: 70.000)
+N290( Safety:)
+N300( Tool Cutting Moves: Safe No Gouges)
+N310( Tool Leads: Safe No Gouges)
+N320( Tool Links: Safe No Gouges)
+N330( Holder Cutting Moves: Safe No Collisions)
+N340( Holder Leads: Safe No Collisions)
+N350( Holder Links: Safe No Collisions)
+N360( Toolpath: Drilling)
+N370( STEPOVER: 5.000)
+N380( TOLERANCE:0.100)
+N390( RADIAL THICKNESS: 0.000)
+N400( AXIAL THICKNESS: 0.000)
+N410( Toolpath Stats:)
+N420( LENGTH: 109.000)
+N430( TIME: 0/00/03)
+N440( LIFTS: 1)
+N450X0Y0Z3.S2200M3
+N460G1Z-3.M8F300
+N470G0Z100.
+N480M9
+N490G91G28Z0
+N500G49H0
+N510G28X0Y0
+N520M30

@@ -1,0 +1,44 @@
+%
+O0001
+N10( Part Name     : A1_12_SHENK )
+N15( Program Name  : A1_12_SHENK )
+N20( Program Date  : 08.03.19 - 16:15:39 )
+N25( Programmed by : Full )
+N30( PowerMILL Cb  : 1117241 )
+N35( DP Version    : 1516 )
+N40( Option File   : haasvf4 )
+N45( Output Plane  : 1 )
+N50(   )
+N55( TOOL LIST :  1 tools )
+N60( No.  ID                   Diameter  Tip Rad   Length )
+N65( 1    12_SHENK             12.000    0.0       60.000 )
+N70(   )
+N75(   )
+N80( ESTIMATED CUTTING TIME :  1 TOOLPATHS = 00:00:16 )
+N85(   )
+N90 G90 G40 G80 G00 G21 G54
+N95( TOOL NO.  : 1 )
+N100( TOOL TYPE : ENDMILL )
+N105( TOOL ID   : 12_SHENK )
+N110( TOOL DIA. 12.0 LENGTH 60.0 )
+N115 M6 T2
+N120 M1
+N125 G0 G17 G21 G40 G54 G80 G90
+N130 S50 M3
+N135( ========= )
+N140( Toolpath  : A1_12_SHENK )
+N145( ========= )
+N150 M8
+N155 G0 X0.0 Y0.0
+N160 G0 G43 H02 D2
+N165 G0
+N170 G0 Z200.0
+N175 G0 X17.214 Y178.224
+N180 G0 Z55.0
+N185 G1 Z47.5 F50.00
+N190 G0 Z200.0
+N195 M9
+N200 G0 Z200.0
+N205 M1
+N210 M30
+%

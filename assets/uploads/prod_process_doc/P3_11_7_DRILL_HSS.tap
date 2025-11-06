@@ -1,0 +1,129 @@
+
+G40G17G80G49
+G0G90Z400.
+G55G90
+( Toolpath Name: P3_11_7_DRILL_HSS)
+( Output:)
+( Units: MM)
+( Tool Coordinates: Tip)
+( Tool Number: 1)
+( Tool Id: 11_7_DRILL)
+( Coolant: Standard)
+( Gauge Length: 57.500)
+( No canned drilling cycles)
+( Block:)
+( MIN X: -11.000)
+( MIN Y: -147.498)
+( MIN Z: -80.000)
+( MAX X: 11.000)
+( MAX Y: 147.499)
+( MAX Z: -50.000)
+( COORDINATE SYSTEM: Active Workplane)
+( Datum - Tool Tip:)
+(   X: -0.000)
+(   Y: 0.001)
+(   Z: 400.000)
+( Number of Flutes: 1)
+( Tool:   Drill)
+( DIAMETER: 11.500)
+( TAPER ANGLE: 60.000)
+( Safety:)
+( Tool Cutting Moves: Safe No Gouges)
+( Tool Leads: Safe No Gouges)
+( Tool Links: Safe No Gouges)
+( Holder Cutting Moves: Collisions Not Checked)
+( Holder Leads: Collisions Not Checked)
+( Holder Links: Collisions Not Checked)
+( Toolpath: Drilling)
+( STEPOVER: 5.000)
+( TOLERANCE:0.100)
+( RADIAL THICKNESS: 0.000)
+( AXIAL THICKNESS: 0.000)
+( Toolpath Stats:)
+( LENGTH: 1363.370)
+( TIME: 0/02/10)
+( LIFTS: 27)
+X0Y0S800M3
+Z-46.75M8
+G1Z-50.75F20
+G0Z-46.75
+Z-50.55
+G1Z-51.75
+G0Z-46.75
+Z-51.55
+G1Z-52.75
+G0Z-46.75
+Z-52.55
+G1Z-53.75
+G0Z-46.75
+Z-53.55
+G1Z-54.75
+G0Z-46.75
+Z-54.55
+G1Z-55.75
+G0Z-46.75
+Z-55.55
+G1Z-56.75
+G0Z-46.75
+Z-56.55
+G1Z-57.75
+G0Z-46.75
+Z-57.55
+G1Z-58.75
+G0Z-46.75
+Z-58.55
+G1Z-59.75
+G0Z-46.75
+Z-59.55
+G1Z-60.75
+G0Z-46.75
+Z-60.55
+G1Z-61.75
+G0Z-46.75
+Z-61.55
+G1Z-62.75
+G0Z-46.75
+Z-62.55
+G1Z-63.75
+G0Z-46.75
+Z-63.55
+G1Z-64.75
+G0Z-46.75
+Z-64.55
+G1Z-65.75
+G0Z-46.75
+Z-65.55
+G1Z-66.75
+G0Z-46.75
+Z-66.55
+G1Z-67.75
+G0Z-46.75
+Z-67.55
+G1Z-68.75
+G0Z-46.75
+Z-68.55
+G1Z-69.75
+G0Z-46.75
+Z-69.55
+G1Z-70.75
+G0Z-46.75
+Z-70.55
+G1Z-71.75
+G0Z-46.75
+Z-71.55
+G1Z-72.75
+G0Z-46.75
+Z-72.55
+G1Z-73.75
+G0Z-46.75
+Z-73.55
+G1Z-74.75
+G0Z-46.75
+Z-74.55
+G1Z-75.75
+G0Z-46.75
+Z-75.55
+G1Z-76.06
+G0Z400.
+M9
+M30

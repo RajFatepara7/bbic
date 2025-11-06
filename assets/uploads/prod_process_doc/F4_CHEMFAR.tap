@@ -1,0 +1,52 @@
+%
+:0001
+G40G17G80G49
+G0G90Z400.
+G55G90
+( Toolpath Name: F4_CHEMFAR)
+( Output:)
+( Units: MM)
+( Tool Coordinates: Tip)
+( Tool Number: 1)
+( Tool Id: 7_DRILL)
+( Coolant: Standard)
+( Gauge Length: 34.000)
+( No canned drilling cycles)
+( Block:)
+( MIN X: -12.500)
+( MIN Y: -140.000)
+( MIN Z: -447.511)
+( MAX X: 535.000)
+( MAX Y: 127.500)
+( MAX Z: 17.882)
+( COORDINATE SYSTEM: Active Workplane)
+( Datum - Tool Tip:)
+(   X: 261.250)
+(   Y: -6.250)
+(   Z: 400.000)
+( Number of Flutes: 1)
+( Tool:   Drill)
+( DIAMETER: 6.800)
+( TAPER ANGLE: 60.000)
+( Safety:)
+( Tool Cutting Moves: Safe No Gouges)
+( Tool Leads: Safe No Gouges)
+( Tool Links: Safe No Gouges)
+( Holder Cutting Moves: Collisions Not Checked)
+( Holder Leads: Collisions Not Checked)
+( Holder Links: Collisions Not Checked)
+( Toolpath: Drilling)
+( STEPOVER: 5.000)
+( TOLERANCE:0.100)
+( RADIAL THICKNESS: 0.000)
+( AXIAL THICKNESS: 0.000)
+( Toolpath Stats:)
+( LENGTH: 675.251)
+( TIME: 0/00/27)
+( LIFTS: 1)
+X0Y0S300M3
+Z0M8
+G1Z-6.963F30
+G0Z400.
+M9
+M30

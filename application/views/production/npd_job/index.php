@@ -1,0 +1,222 @@
+<?php $this->load->view('includes/header'); ?>
+<div class="page-wrapper">
+    <div class="container-fluid bg-container">
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <ul class="nav nav-pills">
+                                    <li class="nav-item"> <button onclick="statusTab('jobcardTable',0);" class=" btn waves-effect waves-light btn-outline-info active" style="outline:0px" data-toggle="tab" aria-expanded="false">Pending</button> </li>
+                                    <li class="nav-item"> <button onclick="statusTab('jobcardTable',1);" class=" btn waves-effect waves-light btn-outline-success" style="outline:0px" data-toggle="tab" aria-expanded="false">Completed</button> </li>
+                                </ul>
+                            </div>
+                            <div class="col-md-2">
+                                <h4 class="card-title text-center">Npd Job Card</h4>
+                            </div>
+                            <div class="col-md-5">
+                                <?php if($shortYear == CURRENT_FYEAR): ?>
+                                <button type="button" class="btn waves-effect waves-light btn-outline-primary float-right addNew permission-write" data-button="both" data-modal_id="modal-lg" data-function="addJobcard" data-form_title="Add Job"><i class="fa fa-plus"></i> Add Job</button>
+                                <?php endif; ?>
+                            </div>                             
+                        </div>                                         
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table id='jobcardTable' class="table table-bordered ssTable" data-url='/getDTRows'></table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>        
+    </div>
+</div>
+
+<?php $this->load->view('includes/footer'); ?>
+<script>
+$(document).ready(function(){
+
+    $(document).on('change', '#rm_item_id', function() {
+		var rm_item_id = $(this).val();
+		var issue_type = $(this).data('issue_type');
+        $("#tbodyData").html("");
+        $("#wt_pcs").val("");
+
+        if(issue_type == 2){
+        	var functionName = 'getFoundryStockData';
+        	var item_code = $(this).data('item_code');
+        	var material_grade = $(this).data('material_grade');
+        	var postData = { item_id: rm_item_id, item_code: item_code, material_grade: material_grade };
+        } else {
+        	var functionName = 'getBatchWiseStockData';
+        	var postData = { rm_item_id: rm_item_id };
+        }
+
+        if(rm_item_id){
+            var wt_pcs = $("#rm_item_id").find(":selected").data('wt_pcs')
+            $("#wt_pcs").val(wt_pcs);
+            $.ajax({
+				type: "POST",
+				url: base_url + controller + '/' + functionName,
+				data: postData,
+				dataType: 'json',
+			}).done(function(response) {
+				$("#tbodyData").html(response.tbodyData);
+			});
+        }
+	});
+
+	$(document).on('keyup change','.batchQty',function(){
+        var id = $(this).data('rowid');
+		var cl_stock = $(this).data('cl_stock');
+		var batchQty = $(this).val();
+		$(".batch_qty"+id).html("");
+		$(".qty").html();
+		if(parseFloat(batchQty) > parseFloat(cl_stock)){
+			$(".batch_qty"+id).html("Stock not avalible.");
+			$(this).val("");
+		}
+    });
+
+    $(document).on("click",".batchCheck",function(){
+        var id = $(this).data('rowid');
+		
+        if($("#md_ch_"+id).attr('check') == "checked"){
+            $("#md_ch_"+id).attr('check','');
+            $("#md_ch_"+id).removeAttr('checked');
+            $(".checkStatus"+id).attr('disabled','disabled');
+        }else{
+            $("#md_ch_"+id).attr('check','checked');
+            $(".checkStatus"+id).removeAttr('disabled');          
+        }
+    });
+    
+    $(document).on("click",".foundryCheck",function(){
+        var id = $(this).data('rowid');
+
+        if($("#md_ch_"+id).attr('check') == "checked"){
+            $("#md_ch_"+id).attr('check','');
+            $("#md_ch_"+id).removeAttr('checked');
+            $(".foundryCheckStatus"+id).attr('disabled','disabled');
+        }else{
+            $("#md_ch_"+id).attr('check','checked');
+            $(".foundryCheckStatus"+id).removeAttr('disabled');
+        }
+    });
+
+	$(document).on('click','.changeNpdJobStatus',function(){
+		var id = $(this).data('id');
+		var status = $(this).data('val');
+		var msg = $(this).data('msg');
+	
+		$.confirm({
+			title: 'Confirm!',
+			content: 'Are you sure want to '+msg+' this Npd Job Card?',
+			type: 'green',
+			buttons: {   
+				ok: {
+					text: "ok!",
+					btnClass: 'btn waves-effect waves-light btn-outline-success',
+					keys: ['enter'],
+					action: function(){
+						$.ajax({
+							url: base_url + controller + '/changeNpdJobStatus',
+							data: {id:id,order_status:status,msg:msg},
+							type: "POST",
+							dataType:"json",
+							success:function(data)
+							{
+								if(data.status==0)
+								{
+									toastr.error(data.message, 'Sorry...!', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+								}
+								else
+								{
+									initTable(); 
+									toastr.success(data.message, 'Success', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+								}
+							}
+						});
+					}
+				},
+				cancel: {
+					btnClass: 'btn waves-effect waves-light btn-outline-secondary',
+					action: function(){
+	
+					}
+				}
+			}
+		});
+	});
+});
+
+function saveStoreLocation(formId){
+    var fd = $('#'+formId).serialize();
+    $.ajax({
+		url: base_url + controller + '/saveStoreLocation',
+		data:fd,
+		type: "POST",
+		dataType:"json",
+	}).done(function(data){
+		if(data.status===0){
+			$(".error").html("");
+			$.each( data.message, function( key, value ) {$("."+key).html(value);});
+		}else if(data.status==1){
+			// window.location.reload();
+			initTable(); $("#storeLocationData").html(data.htmlData);
+			$("#unstoredQty").html(data.unstored_qty);
+			//getProcessWiseData();
+			$('#'+formId)[0].reset();
+			toastr.success(data.message, 'Success', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+		}else{
+			initTable();
+			toastr.error(data.message, 'Error', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+		}				
+	});
+}
+
+function trashStockTrans(id,name='Record'){
+	var send_data = { id:id };
+	$.confirm({
+		title: 'Confirm!',
+		content: 'Are you sure want to delete this '+name+'?',
+		type: 'red',
+		buttons: {   
+			ok: {
+				text: "ok!",
+				btnClass: 'btn waves-effect waves-light btn-outline-success',
+				keys: ['enter'],
+				action: function(){
+					$.ajax({
+						url: base_url + controller + '/deleteStoreLocationTrans',
+						data: send_data,
+						type: "POST",
+						dataType:"json",
+						success:function(data)
+						{
+							if(data.status==0)
+							{
+								toastr.error(data.message, 'Sorry...!', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+							}
+							else
+							{
+								initTable(); $("#storeLocationData").html(data.htmlData);
+								$("#unstoredQty").html(data.unstored_qty);
+								//getProcessWiseData();
+								toastr.success(data.message, 'Success', { "showMethod": "slideDown", "hideMethod": "slideUp", "closeButton": true, positionClass: 'toastr toast-bottom-center', containerId: 'toast-bottom-center', "progressBar": true });
+							}
+						}
+					});
+				}
+			},
+			cancel: {
+                btnClass: 'btn waves-effect waves-light btn-outline-secondary',
+                action: function(){
+
+				}
+            }
+		}
+	});
+}
+</script>
